@@ -1,0 +1,544 @@
+/* Universal */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Federant", serif;
+  font-weight: 400;
+  font-style: normal;
+  transition: all 0.3s ease;
+  /* max-width: 1029px; */
+  /* overflow: auto; */
+  scroll-behavior: smooth;
+  /* margin-right: 10px; */
+  flex-wrap: wrap;
+}
+
+/* Navigation bar */
+header {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    z-index: 1;
+    flex-wrap: wrap;
+    
+}
+
+nav {
+    /* border: 3px solid black; */
+    display: flex;
+    position: relative;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    height: 5rem;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    flex-wrap: wrap;
+}
+
+.navlogo {
+    display: flex;
+    height: 4.5em;
+    width: 4.5em;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    flex-wrap: wrap;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+nav li {
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+li a {
+    text-decoration: none;
+    font-size: 1.9em;
+    color: white;
+    flex-wrap: wrap;
+    flex-wrap: wrap;
+
+}
+
+.nav {
+    /* /* padding:32px 23px; */
+    margin: 23px 56px;
+    flex-wrap: wrap;
+}
+
+ul::before {
+    content: "";
+    background-color: black;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 5rem;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.5;
+    flex-wrap: wrap;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+    font-size: 2.1rem;
+    /* background-color: black; */
+    color: rgb(220, 220, 220);
+    text-shadow: white 2px 2px 10px;
+    flex-wrap: wrap;
+}
+
+/* Home */
+.intro {
+    display: flex;
+
+    flex-direction: column;
+    height: 39rem;
+    color: rgb(255, 255, 255);
+    padding: 23px 32px;
+    margin: 32px 23px;
+    z-index: -5;
+    flex-wrap: wrap;
+    
+}
+
+.home {
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    text-align: center;
+    flex-wrap: wrap;
+    position: absolute;
+    flex-direction: column;
+    right: 26px;
+    top: 116px;
+    width: 40rem;
+    padding: 32px 23px;
+    cursor: pointer;
+    flex-wrap: wrap;
+
+}
+
+.home::before {
+    content: "";
+    background-color: black;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 49rem;
+    width: 100%;
+    z-index: -2;
+    opacity: 0.4;
+    border-radius: 33px;
+    flex-wrap: wrap;
+}
+
+.intro::before {
+    content: "";
+    background: url("https://cdn.pixabay.com/photo/2024/03/26/11/57/woman-8656632_1280.jpg") no-repeat center center/cover;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 57rem;
+    width: 100%;
+    z-index: -5;
+    opacity: 0.85;
+    flex-wrap: wrap;
+}
+
+.homesection {
+    margin: 9px 0px;
+
+    flex-wrap: wrap;
+}
+
+.homesection:hover {
+    text-shadow: white 2px 2px 10px;
+    flex-wrap: wrap;
+}
+
+#head {
+    font-size: 3em;
+    text-shadow: black 4px 2px 1px, white 2px 2px 10px;
+    flex-wrap: wrap;
+}
+
+#head1 {
+    text-shadow: black 4px 1px 1px, white 2px 2px 10px;
+    
+    font-size: 1.5em;
+    flex-wrap: wrap;
+}
+
+.list {
+    text-shadow: black 3px 1px 1px;
+    text-align: left;
+    text-decoration: underline;
+    flex-wrap: wrap;
+}
+
+.list1 {
+    text-align: left;
+    flex-wrap: wrap;
+}
+
+.glow:hover {
+    text-shadow: white 2px 2px 10px;
+    flex-wrap: wrap;
+}
+
+.home:hover {
+    text-shadow: white 2px 2px 10px;
+    flex-wrap: wrap;
+}
+.btn1{
+        width: 7em;
+    /* margin: auto; */
+    font-size: 1.5em;
+    margin: 4px auto;
+    padding: 12px 17px;
+    background-color: rgb(255, 53, 53);
+    color: white;
+    border: 3px solid white;
+    flex-wrap: wrap;
+    cursor: pointer;
+    
+}
+.btn1:hover{
+    background-color: red;
+    font-size: 1.7em;
+    margin: 6px auto;
+    padding: 14px 19px;
+    box-shadow: 0px 0px 30px rgb(255, 255, 255);
+    flex-wrap: wrap;
+
+}
+
+/* services */
+.services {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin: 45px 0px;
+    flex-wrap: wrap;
+    width:100%;
+    position: relative;
+    top:165px;
+   
+
+    
+    background-color: rgba(106, 106, 106, 0.563);
+    flex-wrap: wrap;
+}
+
+/* .services::before{
+    content:"";
+    background: url(https://cdn.pixabay.com/photo/2016/03/02/20/13/grocery-1232944_1280.jpg) no-repeat center center/cover;
+    position: absolute;
+    left:0px;
+    top:816px;
+    height:100px;
+    width: 100%;
+    z-index:-5;
+    opacity: 0.7;
+} */
+.services1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-wrap: wrap;
+
+
+}
+
+.work {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    align-items: center;
+    border: 3px solid black;
+    height: 510px;
+    width: 500px;
+    margin: 23px 32px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 23px 32px;
+    border-radius: 50px;
+    box-shadow: 0px 0px 10px black;
+    background-color: rgb(255, 254, 241);
+
+}
+
+.work img {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    flex-wrap: wrap;
+    box-shadow: 0px 0px 30px black;
+
+}
+
+.services h1 {
+    font-size: 5rem;
+    color: white;
+    text-shadow: 2px 1px 6px black;
+    flex-wrap: wrap;
+    background-color: rgba(0, 0, 0, 1);
+    width: 100%;
+    text-align: center;
+    line-height: 118px;
+    margin: -11px 0px;
+    flex-wrap: wrap;
+}
+.work h3{
+    margin: 23px 0px;
+    flex-wrap: wrap;
+}
+.text, .para{
+    /* text-shadow: 1px 1px 2px black; */
+    flex-wrap: wrap;
+}
+
+.btn{
+   border-radius: 10px;
+    margin: 25px 2px;
+    padding: 9px 17px;
+    font-size: 18px;
+    cursor: pointer;
+    flex-wrap: wrap;
+    
+
+    
+}
+.btn:hover{
+    box-shadow: 0px 0px 30px black;
+    background-color: black;
+    color: white;
+    margin: 27px 2px;
+    padding: 11px 20px;
+    font-size: 20px;
+    flex-wrap: wrap;
+}
+.text{
+    font-size: 2.5em;
+    flex-wrap: wrap;
+}
+.para{
+    font-size: 0.9em;
+    flex-wrap: wrap;
+}
+/* clients */
+.client{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(227, 227, 227);
+    margin-top: 165px;
+    flex-wrap: wrap;
+}
+.client h1{
+    font-size: 4rem;
+    flex-wrap: wrap;
+}
+.class3{
+    display: flex;
+    margin:23px 32px;
+    flex-wrap: wrap;
+}
+.class3 img{
+    display: flex;
+    height: 50px;
+    /* width: 10px; */
+   
+    flex-wrap: wrap;
+}
+.class4{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+/* about us */
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: beige;
+    flex-wrap: wrap;
+}
+.about1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 23px;
+    padding: 23px 32px;
+    flex-wrap: wrap;
+}
+.about1 h1{
+    font-size: 3rem;
+    margin: 23px 0px;
+    flex-wrap: wrap;
+}
+.about1 p{
+    font-size: 1.2rem;
+   
+    
+    padding: 0px 63px;
+    line-height: 1.5;
+    background-color: azure;
+    border-radius: 40px;
+    flex-wrap: wrap;
+}
+.listing{
+    font-size: 2em;
+        margin: 0px 63px;
+    padding: 23px 0px;
+background-color: azure;
+flex-wrap: wrap;
+border-radius: 40px;}
+
+/* contact us */
+.contact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    /* background-color: white; */
+    /* width:100px; */
+    
+
+}
+.contact3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(227, 227, 255);
+    width: 1000px;
+    border-radius: 40px;
+    margin: 32px 0px;
+    box-shadow: 0px 0px 10px black;
+    border:5px solid black;
+    flex-wrap: wrap;
+}
+.contact::before{
+    content:"";
+    background: url("https://img.freepik.com/free-photo/flat-lay-vegetables-frame_23-2148516769.jpg") no-repeat center center/cover;
+    position: absolute;
+    height: 617px;
+    width: 100%;
+    left:0px;
+    z-index: -1;
+    opacity: 0.7;
+    flex-wrap: wrap;
+}
+.contact1{
+    display: flex;
+    border:none;
+    margin: 8px 0px;
+    flex-wrap: wrap;
+    /* padding: 23px 32px; */
+}
+.contact h1{
+    font-size: 4rem;
+    color: rgb(0, 0, 0);
+    text-shadow: 2px 1px 6px black;
+    flex-wrap: wrap;
+}
+.input{
+        width: 473px;
+    height: 48px;
+    border-radius: 10px;
+    border: 5px solid black;
+    box-shadow: 0px 0px 17px black;
+    padding: 2px 16px;
+    font-size: 1.5rem;
+    margin: 4px 0px;
+    background-color:rgb(227, 227, 255) ;
+    cursor: pointer;
+    flex-wrap: wrap;
+
+}
+.input:hover{
+    box-shadow: 0px 0px 17px rgb(255, 255, 255);
+    flex-wrap: wrap;
+}
+.btn2{
+    border-radius: 10px;
+    /* margin: 25px 2px; */
+    padding: 9px 17px;
+    font-size: 18px;
+    width:12em;
+        margin: 13px 17px;
+        background-color: rgb(227, 227, 255);
+        box-shadow: 0px 0px 17px black;
+        cursor: pointer;
+        flex-wrap: wrap;
+}
+.btn2:hover{
+    box-shadow: 0px 0px 17px rgb(255, 255, 255);
+    background-color: rgb(255, 236, 236);
+    padding: 10px 18px;
+    font-size: 19px;
+    margin: 14px 18px;
+    color: rgb(36, 36, 36);
+    flex-wrap: wrap;
+}
+#feedback{
+    /* width: 473px;
+    height: 48px; */
+    resize: none;
+    flex-wrap: wrap;
+}
+
+/* footer  */
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    position: relative;
+    bottom: 0px;
+    font-size: 1rem;
+    flex-wrap: wrap;
+}
+/* float button */
+.top a{
+        position: fixed;
+    right: 2px;
+    bottom: 5px;
+    font-size: 1.5rem;
+    border: 3px solid white;
+    background-color: black;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    flex-wrap: wrap;
+}
+.top a:hover{
+    box-shadow: 0px 0px 17px rgb(255, 255, 255);
+    text-shadow: 0px 0px 10px rgb(0, 0, 0);
+    background-color: white;
+    color:black;
+    flex-wrap: wrap;
+}
+/* some imp work */
+/* body{
+    overflow-x: auto;
+} */

@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    padding: 0  ;
+    overflow: auto;
+}
+nav{
+    /* width:320px; */
+}
+.navlogo{
+    height: 2.5em;
+    width: 2.5em;
+}
+.footer{
+    font-size: 0.35rem;
+}
+.contact3{
+     width: 297px;
+}
+.input{
+    width: 237px;
+        height: 24px;
+        font-size: 1rem;
+        margin: 0px 7px;
+        border: 0.1rem solid black;
+    }
+.btn2{
+            font-size: 11px;
+        width: 10em;
+        padding: 5px;
+        margin: 3px 12px;
+    }
+
+.contact h1{
+    font-size: 1rem;
+        margin: 5px 18px;
+}
+.work{
+    height: 440px;
+        width: 245px;
+        margin: 36px;
+        padding: 2px;
+    }
+.btn{
+    font-size: 10px;
+}
+.work img{
+    height: 100px;
+    width: 100px;}
+.para{
+    font-size: 0.8rem;}
+.text{
+    font-size: 2rem;
+    text-align: center;
+}
+.services h1{
+    font-size: 2.8rem;
+        line-height: 62px;
+        margin: 0px -73px;
+        margin-left: -79px;
+    }
+.home{
+    right: 18px;
+    top: 116px;
+    width: 15rem;
+    padding: 32px 23px;
+    
+}
+#head{
+    font-size: 1.192em;
+}
+#head1{
+    font-size: 0.884em;
+}
+.list{
+    font-size: 0.6rem;
+}
+.list1{
+    font-size: 0.6rem;
+}
+.homesection{
+    font-size: 0.6rem;
+}
+.btn1{
+    font-size: 0.5rem;
+        padding: 2px 3px;
+        border: 1px solid white;
+}
+li a{
+    font-size: 0.9em;
+}
+.nav{
+    margin: 0px 6px;
+}
+.contact::before{
+    height: 364px;
+}
+.top a{
+    font-size: 0.9rem;
+}
+.home::before{
+    height: 39rem;
+}
+.about1 h1{
+    font-size: 2rem;
+        margin: 0;
+    }
+
+.about1 p{
+    font-size: 0.9rem;
+        margin: 0;
+    }
+
+.listing{
+    font-size: 1em;
+        margin: 0;
+}
+.navbar a:hover{
+    font-size: 1.2rem;
+}
+.btn1:hover{
+    font-size: 0.7em;
+    margin: 2px auto;
+    padding: 2px 3px;
+}
+.btn:hover{
+     margin: 25px 1px;
+    padding: 10px 18px;
+    font-size: 12px;
+}
+.btn2:hover{
+     padding: 6px;
+        margin: 4px 13px;
+        font-size: 12px;
+    }
